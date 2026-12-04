@@ -36,24 +36,32 @@ List primary and secondary stakeholders and their interests.
  2. Lawful disclosure: The comany must verify the police request and establish the appropriate legal basis for sharing the recordings.
  3. Data minimisation: HomeSphere should avoid sharing more  personal information than is necessary for the investigation.
 - **Ethical** (e.g., fairness, autonomy, accountability, transparency):
-  1. Privacy: The company should respect customer's private conservations and personal information.
-  2. Transparency: Customers should understand how their information may be accessed and shared.
-  3. Accountability: HomeSphere should take responsibility for its decision and keep records of data disclosure.
-  4. Trust: Sharing unnecessary recordings could damage the relationship between the company and its customers. 
+1. Privacy: The company should respect customer's private conservations and personal information.
+2. Transparency: Customers should understand how their information may be accessed and shared.
+3. Accountability: HomeSphere should take responsibility for its decision and keep records of data disclosure.
+4. Trust: Sharing unnecessary recordings could damage the relationship between the company and its customers. 
   - 
 - **Social** (e.g., societal impact, accessibility, digital divide, public trust):  
-  1.
+1. Public trust: Customers may lose trust in smart-home technology if they believe their private recordings can be shared unnecessarily.
+2. Safety and justice: Audio evidence could help the police investigate crimes and protect the public.
+3. Impact on families:Unrelated private conversation could affect the privacy and relationships of people living in the room. 
 
 ## 4) Evidence from Sources
 > Add brief notes + links. Prefer reputable sources (laws/regulations, ACM/IEEE codes, regulators, case law, academic articles, credible news).
-- **Laws/Regulation:**  
+- **Laws/Regulation:**
+- Uk general data protection regulation(UK GDPR)
+- Article 5 explains that personal information must be handled fairly, securely and only or specific purposes.
+- Data protection act: The law works alongside the UK GDRR and provides rules for processing personal information.
+- Information Commissoner's Office(ICO): The ICO explains that organisations can share personal information with the police when its necessary and proportionate.
   - 
 - **Professional codes (ACM/IEEE):**  
+  - ACM Code of Ethics: The ACM code of ethics says computing professional should respect privacy, avoid harm and protect confidental information.
+  - IEEE Code of Ethics: The IEEE Code of the ethicd encourages technology professoionals to protect public safety, respect privacy and consider the social effects of technology.
   - 
 - **Similar cases / precedents:**  
-  - 
+  - Amazon Echo-Arkanasas Police: This case is similar to Homosphere because both situations involve police requesting recordings from a smart-home device. It shows why technology companies must consider privacy and legal responsibilites
 - **Academic or news articles:**  
-  - 
+  - University of blatimore school of law-Smart Speaker Privacy: An academic legal article discusses the Amazon Echo investigation and the privacy questions raised when police request information from smart devices.Its explain the conflict between criminal investigations and personal privacy.
 
 ## 5) Analysis & Trade-offs
 Address:
